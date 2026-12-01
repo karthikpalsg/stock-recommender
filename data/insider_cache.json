@@ -25008,5 +25008,185 @@
     "transactions": [
       "F"
     ]
+  },
+  "APLD_0001166816-26-000011": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Nottenburg Richard N",
+    "transactions": [
+      "S"
+    ]
+  },
+  "APLD_0001900445-26-000008": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Zhang Jason Gechen",
+    "transactions": [
+      "P"
+    ]
+  },
+  "COHR_0000899140-26-001416": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "PAGLIUCA STEPHEN G",
+    "transactions": [
+      "P",
+      "P",
+      "P",
+      "P",
+      "P",
+      "P",
+      "P",
+      "P",
+      "P"
+    ]
+  },
+  "CRWD_0001778564-26-000217": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Kurtz George",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "FIVN_0001770686-26-000012": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Mathradas Amit",
+    "transactions": [
+      "P"
+    ]
+  },
+  "GNRC_0001437749-26-038455": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Taffe Norman P",
+    "transactions": [
+      "M",
+      "S"
+    ]
+  },
+  "HOOD_0001104659-26-132872": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Malka Meyer",
+    "transactions": [
+      "P",
+      "P"
+    ]
+  },
+  "IPGP_0001111928-26-000187": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Samartsev Igor",
+    "transactions": []
+  },
+  "JOBY_0001819848-26-000539": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Bowles Gregory",
+    "transactions": [
+      "S"
+    ]
+  },
+  "LUMN_0000018926-26-000080": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Hinshaw John M",
+    "transactions": [
+      "P"
+    ]
+  },
+  "SNDK_0001242648-26-000065": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Goeckeler David",
+    "transactions": [
+      "F"
+    ]
+  },
+  "SNDK_0001242648-26-000064": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Shek Bernard",
+    "transactions": [
+      "F"
+    ]
+  },
+  "SNDK_0001242648-26-000063": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Ilkbahar Alper",
+    "transactions": [
+      "F",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "SYNA_0001213272-26-000029": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Bodensteiner Lisa",
+    "transactions": [
+      "S",
+      "S"
+    ]
+  },
+  "TEAM_0001666120-26-000044": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P",
+      "P",
+      "P",
+      "P"
+    ]
   }
 }

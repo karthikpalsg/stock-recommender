@@ -2728,5 +2728,25 @@
     "score": 28,
     "reason": "Patent acquisition with contingent payments; no revenue/guidance impact evident",
     "filing_date": "2026-11-27"
+  },
+  "HON_0000773840-26-000146": {
+    "score": 42,
+    "reason": "Board appointment announcement; no financial guidance, earnings, or business updates.",
+    "filing_date": "2026-11-30"
+  },
+  "LUNR_0001193125-26-482127": {
+    "score": 25,
+    "reason": "Executive departure and interim appointment; no guidance, no earnings data",
+    "filing_date": "2026-11-30"
+  },
+  "PRGS_0001552781-26-000571": {
+    "score": 65,
+    "reason": "CEO succession with internal promotion, strategic continuity, strong track record messaging",
+    "filing_date": "2026-11-30"
+  },
+  "RGTI_0001104659-26-132638": {
+    "score": 72,
+    "reason": "Strategic partnership, tech validation, ambitious roadmap, positive momentum",
+    "filing_date": "2026-11-30"
   }
 }
