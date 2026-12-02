@@ -25188,5 +25188,256 @@
       "P",
       "P"
     ]
+  },
+  "ADBE_0001584805-26-000003": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Chakravarthy Anil",
+    "transactions": []
+  },
+  "APLD_0001628280-26-076532": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "MILLER DOUGLAS S",
+    "transactions": [
+      "P"
+    ]
+  },
+  "COHR_0000899140-26-001428": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Mocciaro Ilaria",
+    "transactions": [
+      "F",
+      "F"
+    ]
+  },
+  "COHR_0000899140-26-001427": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Luther Sherri R",
+    "transactions": [
+      "F"
+    ]
+  },
+  "COHR_0000899140-26-001426": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Eng Julie Sheridan",
+    "transactions": [
+      "F"
+    ]
+  },
+  "COHR_0000899140-26-001425": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Beard Robert P",
+    "transactions": [
+      "F",
+      "S"
+    ]
+  },
+  "COHR_0000899140-26-001424": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "ANDERSON JAMES ROBERT",
+    "transactions": [
+      "F"
+    ]
+  },
+  "FLNC_0001104659-26-133458": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "BULLS HERMAN E",
+    "transactions": [
+      "P"
+    ]
+  },
+  "FTNT_0001821008-26-000009": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Napolitano Janet",
+    "transactions": [
+      "S"
+    ]
+  },
+  "GNRC_0001437749-26-038700": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Jagdfeld Aaron",
+    "transactions": [
+      "S"
+    ]
+  },
+  "INFQ_0001012975-26-001128": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "MAVERICK CAPITAL LTD",
+    "transactions": [
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "IRM_0001566391-26-000030": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Meaney William L",
+    "transactions": [
+      "M",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "IRM_0001769841-26-000015": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "McIntosh Greg W",
+    "transactions": [
+      "S"
+    ]
+  },
+  "IRM_0001732058-26-000023": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Kidd Mark",
+    "transactions": [
+      "S"
+    ]
+  },
+  "OKLO_0002021786-26-000025": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": true,
+    "owner": "Cochran Caroline",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "OKLO_0002021433-26-000025": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": true,
+    "owner": "DeWitte Jacob",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "OKLO_0002164059-26-000004": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Petit de Mange Edward",
+    "transactions": [
+      "M",
+      "S"
+    ]
+  },
+  "OKLO_0002146828-26-000016": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Hanson John",
+    "transactions": [
+      "M",
+      "S"
+    ]
+  },
+  "OKLO_0002080717-26-000017": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Goodwin William Carroll Murphy",
+    "transactions": [
+      "M",
+      "S"
+    ]
+  },
+  "OKLO_0002163354-26-000006": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Webster Ryan",
+    "transactions": [
+      "M",
+      "S"
+    ]
+  },
+  "OKLO_0002147680-26-000022": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Renner Alexandra",
+    "transactions": [
+      "M",
+      "M",
+      "S"
+    ]
+  },
+  "RKLB_0002001011-26-000160": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Spice Adam C.",
+    "transactions": [
+      "M",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "SYNA_0001984784-26-000034": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Gupta Vikram",
+    "transactions": [
+      "S"
+    ]
+  },
+  "TEAM_0001666120-26-000046": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P"
+    ]
+  },
+  "TEAM_0001666120-26-000045": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P",
+      "P"
+    ]
   }
 }
