@@ -25439,5 +25439,195 @@
       "P",
       "P"
     ]
+  },
+  "BE_0001193125-26-485609": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Sridhar KR",
+    "transactions": [
+      "G",
+      "G"
+    ]
+  },
+  "CIFR_0001123292-26-001580": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": true,
+    "owner": "V3 Holding Ltd",
+    "transactions": [
+      "J"
+    ]
+  },
+  "COHR_0000899140-26-001431": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Eng Julie Sheridan",
+    "transactions": [
+      "S"
+    ]
+  },
+  "CRWD_0001201326-26-000031": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "GANDHI SAMEER K",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "CRWD_0001778564-26-000219": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Kurtz George",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "GNRC_0001437749-26-038704": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Raabe Kyle Andrew",
+    "transactions": [
+      "S",
+      "M",
+      "S"
+    ]
+  },
+  "MRVL_0001628280-26-076881": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Koopmans Chris",
+    "transactions": [
+      "S"
+    ]
+  },
+  "NBIS_0001513845-26-000160": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Alonso Sanchez Maria del Dado",
+    "transactions": [
+      "S"
+    ]
+  },
+  "NBIS_0001513845-26-000158": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Boynton John Wilson IV",
+    "transactions": [
+      "S"
+    ]
+  },
+  "RNG_0002057569-26-000046": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Arora Tarun",
+    "transactions": [
+      "S",
+      "S",
+      "F"
+    ]
+  },
+  "SYNA_0001196198-26-000007": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Geeslin Keith",
+    "transactions": [
+      "S",
+      "S"
+    ]
+  },
+  "TEAM_0001968919-26-000002": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Smith Christian",
+    "transactions": [
+      "A"
+    ]
+  },
+  "TEAM_0001372397-26-000001": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Sordello Steven J",
+    "transactions": [
+      "A"
+    ]
+  },
+  "TEAM_0001674730-26-000002": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Belsky Scott",
+    "transactions": [
+      "A"
+    ]
+  },
+  "TEAM_0001295031-26-000014": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Brown Shona L",
+    "transactions": [
+      "A"
+    ]
+  },
+  "TEAM_0002108066-26-000008": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "SABHARWAL ANIL",
+    "transactions": [
+      "A"
+    ]
+  },
+  "TEAM_0002087576-26-000002": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "WARNER JASON",
+    "transactions": [
+      "A"
+    ]
+  },
+  "TEAM_0001786951-26-000032": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Zatlyn Michelle",
+    "transactions": [
+      "A"
+    ]
   }
 }
