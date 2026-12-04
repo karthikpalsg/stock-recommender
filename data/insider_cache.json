@@ -25629,5 +25629,375 @@
     "transactions": [
       "A"
     ]
+  },
+  "AMPG_0001493152-26-055262": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Modi Shailesh",
+    "transactions": [
+      "A"
+    ]
+  },
+  "AMPG_0001493152-26-055261": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Lee Andrew Dylan",
+    "transactions": [
+      "A"
+    ]
+  },
+  "AMPG_0001493152-26-055259": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Mazziota Daniel Richard",
+    "transactions": [
+      "A"
+    ]
+  },
+  "AMZN_0001018724-26-000060": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Herrington Douglas J",
+    "transactions": [
+      "S"
+    ]
+  },
+  "ANET_0001596532-26-000314": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "TEMPLETON MARK B",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "ANET_0001596532-26-000313": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Breithaupt Chantelle Yvette",
+    "transactions": [
+      "S"
+    ]
+  },
+  "CRWV_0001769628-26-000483": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Agrawal Nitin",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "DDOG_0001561550-26-000346": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Callahan Michael James",
+    "transactions": [
+      "C"
+    ]
+  },
+  "FIVN_0001504970-26-000006": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Ramakrishna Sudhakar",
+    "transactions": [
+      "P"
+    ]
+  },
+  "FLNC_0001104659-26-134423": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Monday Jeffrey Richard",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "FLNC_0001104659-26-134421": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Philpot Michelle",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "FLNC_0001104659-26-134412": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Da Santos Bernerd",
+    "transactions": []
+  },
+  "FLNC_0001104659-26-134409": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Mathis Vincent",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "GLW_0000024741-26-000283": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Eggers Daniel L.",
+    "transactions": []
+  },
+  "HON_0001821498-26-000001": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Batra Udit",
+    "transactions": []
+  },
+  "HOOD_0001870529-26-000015": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Loop Paula",
+    "transactions": [
+      "M"
+    ]
+  },
+  "HOOD_0001707112-26-000010": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Bazzano Dara",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "HOOD_0002108589-26-000027": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Verma Shiv",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "HOOD_0001659211-26-000020": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Quirk Steven M.",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "HOOD_0001705560-26-000029": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Gallagher Daniel Martin Jr",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "JOBY_0001819848-26-000545": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Sciarra Paul Cahill",
+    "transactions": [
+      "S"
+    ]
+  },
+  "JOBY_0001819848-26-000544": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Brumana Rodrigo",
+    "transactions": [
+      "M",
+      "S",
+      "S"
+    ]
+  },
+  "NEO_0001628280-26-077084": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Stone Warren",
+    "transactions": [
+      "F"
+    ]
+  },
+  "OKLO_0001855623-26-000024": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Bealmear Richard Craig",
+    "transactions": [
+      "M",
+      "S",
+      "M"
+    ]
+  },
+  "PLTR_0001840244-26-000025": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Stat Lauren Elaina Friedman",
+    "transactions": [
+      "S"
+    ]
+  },
+  "PLTR_0001824159-26-000023": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Sankar Shyam",
+    "transactions": [
+      "C",
+      "S"
+    ]
+  },
+  "RNG_0001586648-26-000041": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Makagon Kira",
+    "transactions": [
+      "F",
+      "S"
+    ]
+  },
+  "RNG_0001772661-26-000028": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Agarwal Vaibhav",
+    "transactions": [
+      "F",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "RNG_0001586647-26-000013": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Shmunis Vladimir",
+    "transactions": [
+      "A",
+      "F"
+    ]
+  },
+  "RNG_0001586695-26-000019": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Marlow John H",
+    "transactions": [
+      "F"
+    ]
+  },
+  "SNOW_0001979088-26-000024": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Kleinerman Christian",
+    "transactions": [
+      "S",
+      "S"
+    ]
+  },
+  "SNOW_0001821737-26-000020": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Dageville Benoit",
+    "transactions": [
+      "G",
+      "S"
+    ]
+  },
+  "TEAM_0001666120-26-000047": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P",
+      "P",
+      "P"
+    ]
+  },
+  "TEAM_0001855496-26-000008": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Berkovitch Eli",
+    "transactions": [
+      "A"
+    ]
+  },
+  "TEM_0001193125-26-487027": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Bartolucci Ryan M",
+    "transactions": [
+      "A"
+    ]
+  },
+  "TEM_0001445826-26-000022": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Epstein David R",
+    "transactions": [
+      "S"
+    ]
+  },
+  "TEM_0001739090-26-000014": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Doudna Jennifer A",
+    "transactions": [
+      "S"
+    ]
+  },
+  "TEM_0002024169-26-000029": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Polovin Andrew",
+    "transactions": [
+      "S"
+    ]
   }
 }
