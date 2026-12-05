@@ -25999,5 +25999,243 @@
     "transactions": [
       "S"
     ]
+  },
+  "ANET_0001596532-26-000316": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Ullal Jayshree",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "COHR_0000899140-26-001432": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "ANDERSON JAMES ROBERT",
+    "transactions": [
+      "G"
+    ]
+  },
+  "DDOG_0001561550-26-000362": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Le-Quoc Alexis",
+    "transactions": [
+      "S"
+    ]
+  },
+  "DDOG_0001561550-26-000361": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Acocella Kerry",
+    "transactions": [
+      "S"
+    ]
+  },
+  "DDOG_0001561550-26-000360": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Blitzer Adam",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "DDOG_0001561550-26-000359": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Li Yanbing",
+    "transactions": [
+      "S"
+    ]
+  },
+  "DDOG_0001561550-26-000358": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Galloreese David",
+    "transactions": [
+      "S"
+    ]
+  },
+  "DDOG_0001561550-26-000357": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Pomel Olivier",
+    "transactions": [
+      "S"
+    ]
+  },
+  "DDOG_0001561550-26-000356": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "OBSTLER DAVID M",
+    "transactions": [
+      "S"
+    ]
+  },
+  "DDOG_0001561550-26-000355": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Walters Sean Michael",
+    "transactions": [
+      "S"
+    ]
+  },
+  "GLW_0000024741-26-000285": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Seetharam Soumya",
+    "transactions": [
+      "F"
+    ]
+  },
+  "NVDA_0001197647-26-000015": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "COXE TENCH",
+    "transactions": [
+      "G"
+    ]
+  },
+  "OSCR_0001568651-26-000112": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Blackley Richard Scott",
+    "transactions": [
+      "S"
+    ]
+  },
+  "OSCR_0001842979-26-000007": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "McAnaney Adam",
+    "transactions": [
+      "S"
+    ]
+  },
+  "OSCR_0001844320-26-000020": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Schlosser Mario",
+    "transactions": [
+      "S"
+    ]
+  },
+  "OSCR_0001911946-26-000009": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Baltrus Victoria",
+    "transactions": [
+      "S"
+    ]
+  },
+  "OSCR_0001888381-26-000007": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Liang Janet",
+    "transactions": [
+      "S"
+    ]
+  },
+  "QBTS_0002129321-26-000020": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "AMES SOPHIE C",
+    "transactions": [
+      "S"
+    ]
+  },
+  "RKLB_0002001011-26-000163": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Ricupati Agostino",
+    "transactions": [
+      "S"
+    ]
+  },
+  "SYNA_0001785783-26-000024": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Patel Rahul G.",
+    "transactions": [
+      "F"
+    ]
+  },
+  "SYNA_0001984784-26-000037": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Gupta Vikram",
+    "transactions": [
+      "F"
+    ]
+  },
+  "SYNA_0001213272-26-000032": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Bodensteiner Lisa",
+    "transactions": [
+      "F"
+    ]
+  },
+  "TEAM_0001666120-26-000048": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P",
+      "P",
+      "P"
+    ]
+  },
+  "TEAM_0001666121-26-000033": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Farquhar Scott",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
   }
 }

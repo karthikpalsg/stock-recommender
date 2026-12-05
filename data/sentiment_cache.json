@@ -2803,5 +2803,25 @@
     "score": 40,
     "reason": "Routine annual meeting filing with no earnings, guidance, or business updates",
     "filing_date": "2026-12-03"
+  },
+  "ACHR_0001824502-26-000092": {
+    "score": 28,
+    "reason": "20% workforce reduction, $20-30M restructuring charges post-acquisition",
+    "filing_date": "2026-12-04"
+  },
+  "AMZN_0001104659-26-134848": {
+    "score": 25,
+    "reason": "Debt offering announcement; no earnings, guidance, or operational updates provided.",
+    "filing_date": "2026-12-04"
+  },
+  "IDCC_0001405495-26-000082": {
+    "score": 42,
+    "reason": "Warrant termination neutral; no guidance, earnings, or strategic announcements",
+    "filing_date": "2026-12-04"
+  },
+  "SYNA_0000817720-26-000116": {
+    "score": 25,
+    "reason": "M&A transaction with equity acceleration; no operational guidance or earnings update provided",
+    "filing_date": "2026-12-04"
   }
 }
