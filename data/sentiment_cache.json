@@ -2823,5 +2823,20 @@
     "score": 25,
     "reason": "M&A transaction with equity acceleration; no operational guidance or earnings update provided",
     "filing_date": "2026-12-04"
+  },
+  "APLD_0001493152-26-055548": {
+    "score": 72,
+    "reason": "Major capital raise for expansion; positive infrastructure growth signal",
+    "filing_date": "2026-12-07"
+  },
+  "COHR_0001193125-26-489658": {
+    "score": 25,
+    "reason": "Chief Accounting Officer departure; no guidance provided; neutral tone",
+    "filing_date": "2026-12-07"
+  },
+  "RGTI_0001104659-26-135030": {
+    "score": 72,
+    "reason": "Significant UK government contract win, \u00a38.5M funding, validates technology roadmap",
+    "filing_date": "2026-12-07"
   }
 }
