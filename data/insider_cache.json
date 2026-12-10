@@ -26686,5 +26686,94 @@
       "S",
       "S"
     ]
+  },
+  "CRM_0001108524-26-000264": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Harris Parker",
+    "transactions": [
+      "M",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "LUMN_0001831269-26-000005": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Johnson Kathleen E",
+    "transactions": [
+      "P"
+    ]
+  },
+  "LUNR_0001628280-26-078229": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Liquori William John Jr",
+    "transactions": [
+      "S"
+    ]
+  },
+  "NVDA_0001818224-26-000008": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Dabiri John",
+    "transactions": [
+      "S"
+    ]
+  },
+  "OKLO_0002146790-26-000037": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Narayanadas Vivek",
+    "transactions": [
+      "S",
+      "M"
+    ]
+  },
+  "SNDK_0001242648-26-000077": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Caulfield Thomas",
+    "transactions": [
+      "G"
+    ]
+  },
+  "TEAM_0001666121-26-000036": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Farquhar Scott",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "TEAM_0001666120-26-000051": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P",
+      "P",
+      "P",
+      "P"
+    ]
   }
 }
