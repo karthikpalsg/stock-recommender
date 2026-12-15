@@ -2918,5 +2918,30 @@
     "score": 25,
     "reason": "Executive departure; no business performance or guidance updates provided.",
     "filing_date": "2026-12-11"
+  },
+  "APLD_0001493152-26-056589": {
+    "score": 72,
+    "reason": "Major capital raise for significant expansion; positive growth signal",
+    "filing_date": "2026-12-14"
+  },
+  "CRWV_0001769628-26-000496": {
+    "score": 85,
+    "reason": "Major financing win, investment-grade ratings, strong customer demand, debt optimization",
+    "filing_date": "2026-12-14"
+  },
+  "LZ_0001286139-26-000039": {
+    "score": 45,
+    "reason": "Strategic acquisition with no material near-term revenue impact; neutral guidance reaffirmation.",
+    "filing_date": "2026-12-15"
+  },
+  "NVTS_0001104659-26-137088": {
+    "score": 75,
+    "reason": "Major strategic partnership, $100M co-investment, capacity expansion, AI market positioning",
+    "filing_date": "2026-12-15"
+  },
+  "REKR_0001437749-26-039760": {
+    "score": 15,
+    "reason": "Debt deferment agreement signals financial distress and liquidity concerns.",
+    "filing_date": "2026-12-15"
   }
 }
