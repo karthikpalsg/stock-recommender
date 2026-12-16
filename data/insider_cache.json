@@ -27343,5 +27343,219 @@
       "S",
       "S"
     ]
+  },
+  "AMD_0000002488-26-000227": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Su Lisa T",
+    "transactions": [
+      "G"
+    ]
+  },
+  "AMD_0000002488-26-000225": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "GRASBY PAUL DARREN",
+    "transactions": [
+      "S"
+    ]
+  },
+  "ANET_0001596532-26-000330": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Nightingale Todd",
+    "transactions": [
+      "S"
+    ]
+  },
+  "CRM_0001108524-26-000266": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Niles Sabastian",
+    "transactions": [
+      "S"
+    ]
+  },
+  "CRWD_0001778564-26-000232": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Kurtz George",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "CRWV_0001769628-26-000502": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "WHITMAN MARGARET C",
+    "transactions": [
+      "M"
+    ]
+  },
+  "CRWV_0001769628-26-000500": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "McVeety Kristen J",
+    "transactions": [
+      "M"
+    ]
+  },
+  "CRWV_0001769628-26-000498": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Agrawal Nitin",
+    "transactions": [
+      "M",
+      "S"
+    ]
+  },
+  "DDOG_0001903980-26-000002": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Walters Sean Michael",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "FLNC_0001104659-26-137460": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Falu Ricardo Manuel",
+    "transactions": [
+      "P"
+    ]
+  },
+  "HOOD_0001870914-26-000033": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Bhatt Baiju",
+    "transactions": [
+      "C",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "HOOD_0001104659-26-137350": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Malka Meyer",
+    "transactions": [
+      "P"
+    ]
+  },
+  "IONQ_0001193125-26-498120": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "de Masi Niccolo",
+    "transactions": [
+      "F"
+    ]
+  },
+  "IONQ_0001193125-26-498118": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "DACIER PAUL T",
+    "transactions": [
+      "F"
+    ]
+  },
+  "OKLO_0002147680-26-000026": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Renner Alexandra",
+    "transactions": [
+      "M",
+      "S"
+    ]
+  },
+  "OKLO_0002146828-26-000018": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Hanson John",
+    "transactions": [
+      "M",
+      "S"
+    ]
+  },
+  "OKLO_0002147680-26-000024": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Renner Alexandra",
+    "transactions": []
+  },
+  "SOUN_0001921640-26-000020": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "ZAGORSEK MICHAEL",
+    "transactions": [
+      "M"
+    ]
+  },
+  "TEAM_0001666121-26-000040": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Farquhar Scott",
+    "transactions": [
+      "S"
+    ]
+  },
+  "TEAM_0001666120-26-000055": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P",
+      "P",
+      "P"
+    ]
   }
 }
