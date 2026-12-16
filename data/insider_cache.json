@@ -27557,5 +27557,303 @@
       "P",
       "P"
     ]
+  },
+  "AVGO_0001104659-26-137886": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "SAMUELI HENRY",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "G"
+    ]
+  },
+  "AVGO_0001104659-26-137882": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "SAMUELI HENRY",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "BKNG_0001875741-26-000014": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Pisano Paulo",
+    "transactions": [
+      "S"
+    ]
+  },
+  "DDOG_0001561550-26-000364": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Acocella Kerry",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "DDOG_0001561550-26-000363": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Le-Quoc Alexis",
+    "transactions": [
+      "C",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "GLW_0000024741-26-000287": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Amin Jaymin",
+    "transactions": [
+      "S"
+    ]
+  },
+  "INOD_0001104659-26-137912": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Singhal Rahul",
+    "transactions": [
+      "A"
+    ]
+  },
+  "INOD_0001104659-26-137911": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Espineli Marissa B",
+    "transactions": [
+      "A"
+    ]
+  },
+  "INOD_0001104659-26-137910": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "ABUHOFF JACK",
+    "transactions": [
+      "A"
+    ]
+  },
+  "INOD_0001104659-26-137908": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Chauhan Jayant",
+    "transactions": [
+      "A"
+    ]
+  },
+  "MRVL_0001628280-26-079636": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Durn Daniel",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "MRVL_0001628280-26-079582": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Bharathi Sandeep",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "NVDA_0001696841-26-000022": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Teter Timothy S.",
+    "transactions": [
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "OUST_0001193125-26-499731": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Gianella Kenneth P.",
+    "transactions": [
+      "S"
+    ]
+  },
+  "OUST_0001193125-26-499719": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Frichtl Mark",
+    "transactions": [
+      "S"
+    ]
+  },
+  "OUST_0001193125-26-499710": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Pacala Charles Angus",
+    "transactions": [
+      "S"
+    ]
+  },
+  "OUST_0001193125-26-499696": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Chung Megan",
+    "transactions": [
+      "S"
+    ]
+  },
+  "OUST_0001193125-26-499680": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "SPENCER DARIEN",
+    "transactions": [
+      "S"
+    ]
+  },
+  "OUST_0001193125-26-499668": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Jacquemet Cyrille",
+    "transactions": [
+      "S"
+    ]
+  },
+  "PL_0001193125-26-499726": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Johnson Ashley F.",
+    "transactions": [
+      "F"
+    ]
+  },
+  "PL_0001193125-26-499701": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Schingler Robert H",
+    "transactions": [
+      "F",
+      "M",
+      "M",
+      "M"
+    ]
+  },
+  "PL_0001193125-26-499688": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Marshall William Spencer",
+    "transactions": [
+      "F"
+    ]
+  },
+  "SATS_0002162273-26-000006": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Flynn Katherine E",
+    "transactions": [
+      "M",
+      "S",
+      "M",
+      "S",
+      "M",
+      "S",
+      "M",
+      "S"
+    ]
+  },
+  "TEAM_0001666121-26-000041": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Farquhar Scott",
+    "transactions": [
+      "S",
+      "S"
+    ]
+  },
+  "TEAM_0001666120-26-000056": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P",
+      "P"
+    ]
   }
 }
