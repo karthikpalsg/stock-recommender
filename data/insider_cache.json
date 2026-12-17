@@ -27969,5 +27969,185 @@
       "M",
       "F"
     ]
+  },
+  "AMD_0000002488-26-000231": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Su Lisa T",
+    "transactions": [
+      "S",
+      "S"
+    ]
+  },
+  "AMD_0000002488-26-000229": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Norrod Forrest Eugene",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "COHR_0000899140-26-001438": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Beard Robert P",
+    "transactions": [
+      "S"
+    ]
+  },
+  "COHR_0000899140-26-001437": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Luther Sherri R",
+    "transactions": [
+      "S"
+    ]
+  },
+  "MRVL_0001628280-26-080036": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "MURPHY MATTHEW J",
+    "transactions": [
+      "S"
+    ]
+  },
+  "UNH_0000731766-26-000302": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Gottlieb Scott",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000301": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "MONTGOMERY RICE VALERIE MD",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000300": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Zaetta Christopher R",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000299": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "DeVeydt Wayne S",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000298": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "HEMSLEY STEPHEN J",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000297": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Gil Kristen",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000296": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Conway Patrick Hugh",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000295": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "MCNABB FREDERICK WILLIAM III",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000294": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Noseworthy John H",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000293": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Baker Charles D.",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000292": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "FLYNN TIMOTHY PATRICK",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000291": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "GARCIA PAUL R",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000290": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Stankiewicz Dennis Andrew",
+    "transactions": [
+      "A"
+    ]
+  },
+  "UNH_0000731766-26-000289": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Noel Timothy John",
+    "transactions": [
+      "A"
+    ]
   }
 }
