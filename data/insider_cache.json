@@ -27855,5 +27855,119 @@
       "P",
       "P"
     ]
+  },
+  "ANET_0001596532-26-000332": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Nightingale Todd",
+    "transactions": [
+      "S"
+    ]
+  },
+  "SNOW_0001715472-26-000015": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Ramaswamy Sridhar",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "F",
+      "F"
+    ]
+  },
+  "SOFI_0001613438-26-000028": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Noto Anthony",
+    "transactions": [
+      "A",
+      "M",
+      "M",
+      "M",
+      "F"
+    ]
+  },
+  "SOFI_0001460835-26-000008": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Hele John C.R.",
+    "transactions": [
+      "M"
+    ]
+  },
+  "SOFI_0002034857-26-000020": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Schuppenhauer Eric",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "SOFI_0001351119-26-000021": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Lavet Robert S",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "SOFI_0001934200-26-000013": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Rishel Jeremy",
+    "transactions": [
+      "M",
+      "M",
+      "M",
+      "F"
+    ]
+  },
+  "SOFI_0002012135-26-000029": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Pinto Arun",
+    "transactions": [
+      "M",
+      "M",
+      "F"
+    ]
+  },
+  "SOFI_0001864508-26-000010": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Lapointe Christopher",
+    "transactions": [
+      "M",
+      "M",
+      "M",
+      "F"
+    ]
+  },
+  "SOFI_0002032458-26-000034": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Keough Kelli",
+    "transactions": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "F"
+    ]
   }
 }
