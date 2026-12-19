@@ -2988,5 +2988,10 @@
     "score": 15,
     "reason": "Major regulatory settlement, $12.5M penalty, export control violations",
     "filing_date": "2026-12-18"
+  },
+  "TE_0001213900-26-130989": {
+    "score": 28,
+    "reason": "Capital raise announcement with vague terms, no earnings/guidance provided",
+    "filing_date": "2026-12-18"
   }
 }
