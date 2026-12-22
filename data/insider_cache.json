@@ -28733,5 +28733,223 @@
       "S",
       "S"
     ]
+  },
+  "CRWD_0001319245-26-000016": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Schumacher Laura J",
+    "transactions": [
+      "A"
+    ]
+  },
+  "CRWD_0001872303-26-000015": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Flower Johanna",
+    "transactions": [
+      "A"
+    ]
+  },
+  "CRWD_0001201326-26-000034": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "GANDHI SAMEER K",
+    "transactions": [
+      "A"
+    ]
+  },
+  "CRWD_0001220632-26-000008": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "DAVIS CARY",
+    "transactions": [
+      "A"
+    ]
+  },
+  "CRWD_0001445832-26-000015": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Watzinger Gerhard",
+    "transactions": [
+      "A"
+    ]
+  },
+  "CRWD_0001253512-26-000017": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "OLEARY DENIS",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "A",
+      "S"
+    ]
+  },
+  "CRWD_0001778564-26-000237": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Kurtz George",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "GLW_0000024741-26-000289": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Verkleeren Ronald L",
+    "transactions": [
+      "S",
+      "G"
+    ]
+  },
+  "HOOD_0001707112-26-000013": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Bazzano Dara",
+    "transactions": [
+      "S"
+    ]
+  },
+  "INOD_0001104659-26-139743": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Singhal Rahul",
+    "transactions": [
+      "F"
+    ]
+  },
+  "MRVL_0001628280-26-080638": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Durn Daniel",
+    "transactions": [
+      "S"
+    ]
+  },
+  "OKLO_0002146790-26-000041": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Narayanadas Vivek",
+    "transactions": [
+      "M",
+      "S"
+    ]
+  },
+  "OSCR_0001193125-26-505623": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Thrive Partners VII Growth GP, LLC",
+    "transactions": [
+      "C",
+      "C"
+    ]
+  },
+  "OSCR_0001193125-26-505605": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Kushner Joshua",
+    "transactions": [
+      "C",
+      "C"
+    ]
+  },
+  "PL_0001193125-26-505050": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Johnson Ashley F.",
+    "transactions": [
+      "J",
+      "J",
+      "S"
+    ]
+  },
+  "PL_0001193125-26-505044": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Schingler Robert H",
+    "transactions": [
+      "J",
+      "J",
+      "S"
+    ]
+  },
+  "RDW_0001819810-26-000149": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Heston Gregory L",
+    "transactions": [
+      "P"
+    ]
+  },
+  "TEAM_0001666120-26-000059": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P",
+      "P",
+      "P",
+      "P",
+      "P",
+      "P",
+      "P"
+    ]
+  },
+  "TEAM_0001666121-26-000044": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Farquhar Scott",
+    "transactions": [
+      "S",
+      "S",
+      "S"
+    ]
   }
 }

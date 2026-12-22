@@ -2993,5 +2993,15 @@
     "score": 28,
     "reason": "Capital raise announcement with vague terms, no earnings/guidance provided",
     "filing_date": "2026-12-18"
+  },
+  "OCC_0001437749-26-040490": {
+    "score": 40,
+    "reason": "8-K filing structure only; no substantive guidance content disclosed",
+    "filing_date": "2026-12-21"
+  },
+  "VST_0001140361-26-048913": {
+    "score": 85,
+    "reason": "Major transformational partnership, 960MW new capacity, long-term Amazon PPA secured",
+    "filing_date": "2026-12-21"
   }
 }
