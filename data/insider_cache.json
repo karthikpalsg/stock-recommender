@@ -28951,5 +28951,51 @@
       "S",
       "S"
     ]
+  },
+  "ANET_0001596532-26-000338": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Breithaupt Chantelle Yvette",
+    "transactions": [
+      "S"
+    ]
+  },
+  "PLTR_0001823940-26-000016": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Glazer David A.",
+    "transactions": [
+      "M",
+      "S"
+    ]
+  },
+  "QBTS_0001907982-26-000206": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "AMES SOPHIE C",
+    "transactions": [
+      "S"
+    ]
+  },
+  "SNDK_0001242648-26-000079": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Shek Bernard",
+    "transactions": [
+      "F"
+    ]
+  },
+  "SOFI_0001196460-26-000006": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "HUTTON GEORGE THOMPSON",
+    "transactions": [
+      "M"
+    ]
   }
 }
