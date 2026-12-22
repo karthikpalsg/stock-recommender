@@ -28997,5 +28997,84 @@
     "transactions": [
       "M"
     ]
+  },
+  "FLNC_0001104659-26-140126": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Philpot Michelle",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "FLNC_0001104659-26-140121": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Mathis Vincent",
+    "transactions": [
+      "M",
+      "M",
+      "F"
+    ]
+  },
+  "OKLO_0002146790-26-000043": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Narayanadas Vivek",
+    "transactions": [
+      "S"
+    ]
+  },
+  "RNG_0002101637-26-000006": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "ElAssir Mahmoud",
+    "transactions": [
+      "S"
+    ]
+  },
+  "TEAM_0001666120-26-000060": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P"
+    ]
+  },
+  "TEAM_0001666121-26-000045": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Farquhar Scott",
+    "transactions": [
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "UNH_0000731766-26-000304": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "HEMSLEY STEPHEN J",
+    "transactions": [
+      "G"
+    ]
+  },
+  "VST_0001703634-26-000010": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Moore Stephanie Zapata",
+    "transactions": [
+      "S"
+    ]
   }
 }

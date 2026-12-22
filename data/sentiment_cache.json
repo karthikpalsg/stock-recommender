@@ -3003,5 +3003,35 @@
     "score": 85,
     "reason": "Major transformational partnership, 960MW new capacity, long-term Amazon PPA secured",
     "filing_date": "2026-12-21"
+  },
+  "CEG_0001868275-26-000134": {
+    "score": 45,
+    "reason": "Routine capacity auction results, all plants cleared, neutral operational update",
+    "filing_date": "2026-12-22"
+  },
+  "INFQ_0001628280-26-080778": {
+    "score": 78,
+    "reason": "Strategic acquisition, market expansion, accelerating commercialization, strong customer demand",
+    "filing_date": "2026-12-22"
+  },
+  "IONQ_0001193125-26-506080": {
+    "score": 25,
+    "reason": "Secondary equity offering; no operational guidance, earnings, or strategic updates provided.",
+    "filing_date": "2026-12-22"
+  },
+  "KTOS_0001069258-26-000093": {
+    "score": 40,
+    "reason": "Routine stock registration filing; no business guidance or operational updates provided.",
+    "filing_date": "2026-12-22"
+  },
+  "NEO_0001628280-26-080873": {
+    "score": 25,
+    "reason": "Board member resignation; no operational guidance or financial updates provided",
+    "filing_date": "2026-12-22"
+  },
+  "VST_0001140361-26-049274": {
+    "score": 65,
+    "reason": "Strong capacity auction clearing with significant MW secured at stable prices",
+    "filing_date": "2026-12-22"
   }
 }
