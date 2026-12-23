@@ -29076,5 +29076,24 @@
     "transactions": [
       "S"
     ]
+  },
+  "LITE_0001573338-26-000023": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "HURLSTON MICHAEL E.",
+    "transactions": [
+      "A",
+      "F"
+    ]
+  },
+  "LITE_0001664898-26-000006": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Chang Eric",
+    "transactions": [
+      "F"
+    ]
   }
 }
