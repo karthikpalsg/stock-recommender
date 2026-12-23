@@ -29095,5 +29095,124 @@
     "transactions": [
       "F"
     ]
+  },
+  "CRM_0001108524-26-000274": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Harris Parker",
+    "transactions": [
+      "M",
+      "F",
+      "M",
+      "F"
+    ]
+  },
+  "CRM_0001108524-26-000272": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Washington Robin L",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "CRM_0001108524-26-000270": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Milano Miguel",
+    "transactions": [
+      "M",
+      "F",
+      "M",
+      "F"
+    ]
+  },
+  "CRM_0001108524-26-000268": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Niles Sabastian",
+    "transactions": [
+      "M",
+      "F",
+      "M",
+      "F",
+      "S"
+    ]
+  },
+  "SNOW_0001628280-26-081178": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Kleinerman Christian",
+    "transactions": [
+      "F",
+      "F",
+      "S"
+    ]
+  },
+  "SNOW_0001628280-26-081175": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Ramaswamy Sridhar",
+    "transactions": [
+      "F",
+      "F"
+    ]
+  },
+  "SNOW_0001628280-26-081172": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Beaulier Jonathan Mead",
+    "transactions": [
+      "F",
+      "F",
+      "F"
+    ]
+  },
+  "SNOW_0001628280-26-081169": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Floering Bradley Robert",
+    "transactions": [
+      "F",
+      "F"
+    ]
+  },
+  "SNOW_0001628280-26-081166": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Raghunathan Vivek",
+    "transactions": [
+      "S",
+      "F"
+    ]
+  },
+  "SNOW_0001628280-26-081163": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Dageville Benoit",
+    "transactions": [
+      "F",
+      "F"
+    ]
+  },
+  "SNOW_0001628280-26-081161": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Ho Emily",
+    "transactions": [
+      "F",
+      "F"
+    ]
   }
 }

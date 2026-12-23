@@ -3033,5 +3033,30 @@
     "score": 65,
     "reason": "Strong capacity auction clearing with significant MW secured at stable prices",
     "filing_date": "2026-12-22"
+  },
+  "AMPG_0001493152-26-058202": {
+    "score": 25,
+    "reason": "Equity payment completion; no guidance, earnings data, or forward outlook provided",
+    "filing_date": "2026-12-23"
+  },
+  "CRWD_0001104659-26-140602": {
+    "score": 25,
+    "reason": "Administrative filing on deferred compensation plan amendment, no business guidance",
+    "filing_date": "2026-12-23"
+  },
+  "HOOD_0001783879-26-000181": {
+    "score": 45,
+    "reason": "Executive compensation announcement; no financial guidance, results, or forward outlook provided",
+    "filing_date": "2026-12-23"
+  },
+  "IDCC_0001405495-26-000090": {
+    "score": 28,
+    "reason": "Warrant termination agreements; no earnings guidance, revenue targets, or strategic direction provided",
+    "filing_date": "2026-12-23"
+  },
+  "LUNR_0001193125-26-507104": {
+    "score": 35,
+    "reason": "Board appointment announcement; no financial guidance, results, or forward outlook provided.",
+    "filing_date": "2026-12-23"
   }
 }
