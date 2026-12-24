@@ -29214,5 +29214,212 @@
       "F",
       "F"
     ]
+  },
+  "ANET_0001596532-26-000342": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Nightingale Todd",
+    "transactions": [
+      "S"
+    ]
+  },
+  "ANET_0001596532-26-000341": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Duda Kenneth",
+    "transactions": [
+      "M",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "AVGO_0001730168-26-000104": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "O'Toole Amie Thuener",
+    "transactions": [
+      "S"
+    ]
+  },
+  "AVGO_0001730168-26-000102": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "TAN HOCK E",
+    "transactions": [
+      "S",
+      "S"
+    ]
+  },
+  "AVGO_0001608425-26-000004": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Kawwas Charlie B",
+    "transactions": [
+      "S"
+    ]
+  },
+  "AVGO_0001730168-26-000100": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Brazeal Mark David",
+    "transactions": [
+      "G",
+      "S"
+    ]
+  },
+  "CIFR_0001887616-26-000028": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Kelly Patrick Arthur",
+    "transactions": [
+      "M",
+      "F",
+      "S"
+    ]
+  },
+  "CIFR_0001887627-26-000016": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Iwaschuk William",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "CIFR_0001887623-26-000027": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Page Tyler",
+    "transactions": [
+      "M",
+      "F"
+    ]
+  },
+  "CRWD_0001921602-26-000014": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Saha Anurag",
+    "transactions": [
+      "S"
+    ]
+  },
+  "CRWD_0001968270-26-000017": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Sentonas Michael",
+    "transactions": [
+      "S"
+    ]
+  },
+  "CRWD_0001778564-26-000239": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Kurtz George",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "CRWD_0001778610-26-000031": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Podbere Burt W.",
+    "transactions": [
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "CRWV_0001769628-26-000504": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Agrawal Nitin",
+    "transactions": [
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "MU_0001354116-26-000004": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Wright MaryAnn",
+    "transactions": [
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "SOUN_0001920484-26-000016": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "SROKA DIANA",
+    "transactions": [
+      "S"
+    ]
+  },
+  "TEAM_0001666121-26-000046": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Farquhar Scott",
+    "transactions": [
+      "S"
+    ]
+  },
+  "TEAM_0001666120-26-000061": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P"
+    ]
   }
 }
