@@ -29623,5 +29623,99 @@
       "S",
       "S"
     ]
+  },
+  "BABA_0001193125-26-511239": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Jiang Fan (FJ)",
+    "transactions": [
+      "M",
+      "M",
+      "M",
+      "S"
+    ]
+  },
+  "BABA_0001193125-26-511238": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Xu Hong",
+    "transactions": [
+      "M",
+      "M",
+      "M",
+      "S"
+    ]
+  },
+  "BABA_0001193125-26-511235": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Jiang Fang",
+    "transactions": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "S"
+    ]
+  },
+  "BABA_0001193125-26-511231": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Yu Siying",
+    "transactions": [
+      "M",
+      "M",
+      "M",
+      "S"
+    ]
+  },
+  "DDOG_0001783984-26-000004": {
+    "is_officer": true,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "Le-Quoc Alexis",
+    "transactions": [
+      "C",
+      "S",
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "ONDS_0001213900-26-133286": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "LAIRD NEIL J",
+    "transactions": [
+      "M",
+      "S"
+    ]
+  },
+  "TEAM_0001666121-26-000049": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Farquhar Scott",
+    "transactions": [
+      "S",
+      "S",
+      "S"
+    ]
+  },
+  "TEAM_0001666120-26-000064": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P"
+    ]
   }
 }
