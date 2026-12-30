@@ -29717,5 +29717,65 @@
       "P",
       "P"
     ]
+  },
+  "OKLO_0001855623-26-000027": {
+    "is_officer": true,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Bealmear Richard Craig",
+    "transactions": []
+  },
+  "SATS_0001138538-26-000008": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "ERGEN CANTEY",
+    "transactions": [
+      "M",
+      "M",
+      "M"
+    ]
+  },
+  "SATS_0002162273-26-000008": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Flynn Katherine E",
+    "transactions": [
+      "G"
+    ]
+  },
+  "SATS_0000904548-26-000017": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "ERGEN CHARLES W",
+    "transactions": [
+      "M",
+      "G"
+    ]
+  },
+  "TEAM_0001666120-26-000065": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Cannon-Brookes Michael",
+    "transactions": [
+      "P",
+      "P",
+      "P",
+      "P"
+    ]
+  },
+  "TEAM_0001666121-26-000050": {
+    "is_officer": false,
+    "is_director": false,
+    "is_ten_pct": false,
+    "owner": "Farquhar Scott",
+    "transactions": [
+      "S",
+      "S",
+      "S"
+    ]
   }
 }
