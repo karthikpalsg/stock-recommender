@@ -29859,5 +29859,14 @@
       "P",
       "P"
     ]
+  },
+  "MP_0001801368-26-000061": {
+    "is_officer": false,
+    "is_director": true,
+    "is_ten_pct": false,
+    "owner": "DUCKWORTH CONNIE K",
+    "transactions": [
+      "A"
+    ]
   }
 }
